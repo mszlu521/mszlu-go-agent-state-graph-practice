@@ -1,0 +1,4 @@
+Direct dependency:
+- modernc.org/sqlite v1.23.1 (SQLite driver; BSD-3-Clause)
+
+Run `go mod download` and `go list -m -json all` before producing a final third-party notice for a redistributed source archive.
