@@ -1,0 +1,3 @@
+This repository contains the course source code. It does not vendor or bundle Go module source code. Dependencies are downloaded according to go.mod and go.sum; each dependency remains subject to its own license and copyright terms.
+
+Direct dependency: modernc.org/sqlite v1.23.1. Its BSD 3-Clause license is reproduced in SQLITE-LICENSE. Transitive module names and versions are recorded in go.mod and go.sum; consult each module’s upstream license before redistributing its code or binaries.
